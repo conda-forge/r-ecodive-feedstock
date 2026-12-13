@@ -3,7 +3,7 @@
 
 package:
   name: r-ecodive
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c8c18d014d81abd89d2c1db91aed0b3910b872754e8873a0a6ec699e85c2cda
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
